@@ -2064,6 +2064,10 @@ void drawOverlay(double cursor, double start) {
     drawText(text, 0.5f, 0.055f, 0.045f, 0xFFFFFFFF, 1);
     drawRect(0.35f, 0.115f, 0.30f, 0.008f, 0x00000090);
     drawRect(0.35f, 0.115f, 0.30f * left, 0.008f, 0x7FB2FFFF);
+    if (left <= 0.0f) {
+        drawText(g_key ? "Start of rewind - Release Page Down" : "Start of rewind - Release LB + RB",
+                 0.5f, 0.14f, 0.027f, 0xFFFFFFFF, 1);
+    }
 }
 
 // ---- The script ----
